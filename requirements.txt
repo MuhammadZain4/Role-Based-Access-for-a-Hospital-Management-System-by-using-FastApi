@@ -1,0 +1,28 @@
+pyodbc
+sqlalchemy
+fastapi
+uvicorn
+
+
+# Authentication & Security
+python-jose[cryptography]
+passlib[bcrypt]
+python-multipart
+
+# Database
+sqlalchemy
+pymysql
+
+# Environment Variables
+python-dotenv
+
+# Frontend - Streamlit
+streamlit
+
+# Data Handling
+pandas
+numpy
+
+# HTTP Requests
+requests
+httpx
